@@ -22,3 +22,7 @@ Package: `com.shivnath.olacompat` (v0.0.1-1, rootful `iphoneos-arm` only — no 
 - Location permission granted
 - App-version / iOS spoof must stay OFF for Ola
 - Untested on other iOS versions, devices, or Ola versions
+
+## Sponsor
+
+If this tweak helps you, consider sponsoring: https://github.com/sponsors/MasterShivnath007
