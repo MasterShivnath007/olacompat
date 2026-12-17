@@ -1,4 +1,6 @@
-Package: com.nightwind.olacompat
+Package: com.shivnath.olacompat
+Conflicts: com.nightwind.olacompat
+Replaces: com.nightwind.olacompat
 Name: OlaCompat
 Version: 0.0.1-1
 Architecture: iphoneos-arm

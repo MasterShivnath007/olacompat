@@ -6,7 +6,7 @@ Add this source: **https://mastershivnath007.github.io/tweaks-repo/**
 
 `sileo://source/https://mastershivnath007.github.io/tweaks-repo/`
 
-Package: `com.nightwind.olacompat` (v0.0.1-1, rootful `iphoneos-arm` only — no `/var/jb`).
+Package: `com.shivnath.olacompat` (v0.0.1-1, rootful `iphoneos-arm` only — no `/var/jb`).
 
 ## What it does
 
