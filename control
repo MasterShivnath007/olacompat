@@ -1,0 +1,9 @@
+Package: com.nightwind.olacompat
+Name: OlaCompat
+Version: 0.0.1-1
+Architecture: iphoneos-arm
+Description: Ola 4.9.61 compatibility fix: TLS pinning bypass, synthetic 200 for retired root probe, jailbreak bypass. Tested on iPhone 12 mini iOS 14.3 (18C66) Taurine rootful, Ola 4.9.61 force-installed. Leave app/version spoofing OFF for Ola.
+Maintainer: Nightwind
+Author: Nightwind
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
